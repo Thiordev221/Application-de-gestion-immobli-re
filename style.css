@@ -1,0 +1,110 @@
+
+#header{
+    transition: opacity 1s ease-in;
+    opacity: 1;
+    animation: header 1s forwards;
+}
+
+@keyframes header{
+    from{
+        transform: translateY(20px);
+        opacity: 0;
+    }
+    
+    to{
+        transform: translateY(0px);
+        opacity: 1;
+    }
+
+}
+.navli {
+  transition: 0.375s ease-in;
+}
+
+.navli span {
+  background-color: black;
+  opacity: 0;
+  transition: opacity 0.375s ease-in;
+}
+.navli .active{
+    background-color: black;
+  opacity: 1;
+  transition: opacity 0.375s ease-in;
+  transition: width 0.375s ease-in;
+  width: 3em;
+}
+
+.navli:hover span {
+  opacity: 1;
+  animation: barre 1s ease-in forwards;
+  width: 100%;
+}
+
+
+@keyframes barre {
+  from {
+    transform: rotateX(90deg);
+  }
+  to {
+    transform: rotateX(180deg);
+  }
+}
+#titre{
+    font-family: "Playfair Display", 'serif';
+      transition: opacity 1s ease-in;
+    animation: header 1s forwards;
+    opacity: 1;
+}
+
+
+#proprietaires_liste{
+      transition: opacity 1s ease-in;
+    opacity: 1;
+    animation: header 1s forwards;
+}
+.proprietaires_liste{
+     transition: opacity 1s ease-in;
+    opacity: 1;
+    animation: header 1s forwards;
+}
+#proprietes_liste{
+      transition: opacity 1s ease-in;
+    opacity: 1;
+    animation: header 1s forwards;
+}
+.proprietes{
+      transition: opacity 1s ease-in;
+    opacity: 1;
+    animation: header 1s forwards;
+}
+.locataires_liste{
+      transition: opacity 1s ease-in;
+    opacity: 1;
+    animation: header 1s forwards;
+}
+.contrats{
+      transition: opacity 1s ease-in;
+    opacity: 1;
+    animation: header 1s forwards;
+}
+#img{
+      transition: opacity 1s ease-in;
+    opacity: 1;
+    animation: header 1s forwards;
+}
+#locataires_liste{
+      transition: opacity 1s ease-in;
+    opacity: 1;
+    animation: header 1s forwards;
+}
+#contrats_liste{
+      transition: opacity 1s ease-in;
+    opacity: 1;
+    animation: header 1s forwards;
+}
+.pagedeconnexion{
+      transition: opacity 1s ease-in;
+    opacity: 1;
+    animation: header 1s forwards;
+}
+
